@@ -8,17 +8,17 @@
 
 <!-- traffic:start -->
 
-最近 14 天（GitHub 滚动窗口，2026-12-04 UTC 采集）
+最近 14 天（GitHub 滚动窗口，2026-12-05 UTC 采集）
 
 | 活动 | 次数 | 窗口内去重数 |
 | --- | ---: | ---: |
-| 克隆仓库 | 199 | 103 位克隆者 |
-| 浏览仓库页面 | 49 | 6 位访客 |
+| 克隆仓库 | 216 | 114 位克隆者 |
+| 浏览仓库页面 | 48 | 5 位访客 |
 
 热门页面按浏览次数排列，最多展示五项。
 
 <table><tr><th>页面</th><th>浏览次数</th><th>独立访客</th></tr>
-<tr><td><code>/WizLiang/LLaMA2-on-OpenLA500</code></td><td>14</td><td>5</td></tr>
+<tr><td><code>/WizLiang/LLaMA2-on-OpenLA500</code></td><td>13</td><td>4</td></tr>
 <tr><td><code>/WizLiang/LLaMA2-on-OpenLA500/graphs/traffic</code></td><td>5</td><td>1</td></tr>
 <tr><td><code>/WizLiang/LLaMA2-on-OpenLA500/tree/master/doc/traffic</code></td><td>5</td><td>1</td></tr>
 <tr><td><code>/WizLiang/LLaMA2-on-OpenLA500/actions/workflows/clone-history.yml</code></td><td>4</td><td>1</td></tr>
