@@ -1,6 +1,8 @@
 `timescale 1ns / 1ps
 ////////////////////////////////////////////////////////////////
 // FP32 Sequential/Pipelined Multiplier (2-Stage Pipeline)
+// Derived from https://github.com/danshanley/FPU (GPL-3.0) via fpmul_seq.v.
+// Modified by Circuit Breakers, 2025-07-09, for pipelining and normalization.
 //
 // Description:
 // This version has been refactored into a 2-stage pipeline to resolve

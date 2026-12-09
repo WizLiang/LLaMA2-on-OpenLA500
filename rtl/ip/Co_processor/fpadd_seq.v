@@ -3,6 +3,7 @@
 // FP32 Adder 
 
 // https://github.com/danshanley/FPU/blob/master/fpu.v
+// Modified by Circuit Breakers, 2025-07-09, for clocked addition and reset.
 
 // Format: 1-bit signed, 8-bit exponents, 23-bit fractions
 

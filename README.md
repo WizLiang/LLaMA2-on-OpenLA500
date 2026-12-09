@@ -6,10 +6,6 @@
 
 LLaMA2-on-OpenLA500 runs a small llama2.c model on an FPGA using a LoongArch32R CPU and a custom matrix–vector accelerator. Circuit Breakers won first prize in the national finals of the 9th CICC (Loongson Cup).
 
-<!-- traffic:start -->
-自 2026-11-08 起累计 **51 次浏览 · 277 次克隆**。此前一年多的流量未归档。[统计明细](doc/traffic/)
-<!-- traffic:end -->
-
 ## 怎么使用这个仓库
 
 - **在比赛平台跑一次推理。** 用仓库里的 [soc_top.bit](bitstream/soc_top.bit) 配置 FPGA，再把自己编译的 `run.bin` 写入 BaseRAM，从串口观察生成文本。第一次复现可以直接使用现成位流。[编译推理程序](#编译推理程序) · [云平台操作步骤](#在比赛云平台运行演示)
@@ -98,7 +94,15 @@ vivado -source create_project.tcl
 
 ## 许可说明
 
-本仓库按组件说明许可，目前没有仓库级许可证。OpenLA500 CPU 核采用[木兰宽松许可证第 2 版](rtl/ip/open-la500/LICENSE)。推理程序移植自 llama2.c，上游代码采用 [MIT 许可证](sdk/software/apps/LICENSE.llama2.c)。stories260K 的发布者在[模型卡](https://huggingface.co/karpathy/tinyllamas)中标注了 MIT。团队自研加速器 RTL 尚未声明单独的开源许可证。
+本仓库按组件说明许可。`rtl/ip/Co_processor/` 中的加速器 Verilog 源码（`*.v`）采用 [GPL-3.0](rtl/ip/Co_processor/LICENSE)。OpenLA500 CPU 核采用[木兰宽松许可证第 2 版](rtl/ip/open-la500/LICENSE)。推理程序移植自 llama2.c，上游代码采用 [MIT 许可证](sdk/software/apps/LICENSE.llama2.c)。stories260K 的发布者在[模型卡](https://huggingface.co/karpathy/tinyllamas)中标注了 MIT。
 
 欢迎在 [Issues](https://github.com/WizLiang/LLaMA2-on-OpenLA500/issues) 中交流复现结果或提交改进建议。
+
+加速器的 `fp_add.v`、`fpadd_seq.v`、`fpmul_seq.v` 和 `fpmul_seq_pipeline.v` 含有源自 GPL-3.0 上游 FPU 的实现。团队调整了时序逻辑，为浮点乘法增加了两级流水线，并修改了规格化逻辑。处理单元使用其中的时序加法器和流水线乘法器。[上游 FPU](https://github.com/danshanley/FPU) · [处理单元](rtl/ip/Co_processor/PE_core.v)
+
+## 仓库访问统计
+
+<!-- traffic:start -->
+自 2026-11-08 起累计 **51 次浏览 · 277 次克隆**。此前一年多的流量未归档。[统计明细](doc/traffic/)
+<!-- traffic:end -->
 

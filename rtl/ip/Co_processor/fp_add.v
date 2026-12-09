@@ -1,3 +1,5 @@
+// Derived from https://github.com/danshanley/FPU (GPL-3.0).
+// Modified by Circuit Breakers, 2025-07-08, for the accelerator adder interface.
 // Floating-Point Adder (IEEE 754)
 // This module is unchanged, but is now instantiated by fp_mac.
 module fp_add(a, b, out);

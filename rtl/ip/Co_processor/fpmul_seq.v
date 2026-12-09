@@ -3,6 +3,7 @@
 // BFP16 Multiplier 
 
 // https://github.com/danshanley/FPU/blob/master/fpu.v
+// Modified by Circuit Breakers, 2025-07-09, for sequential multiplication.
 // with slight modifications to turn FP32 to BFP16
 // for area approximation
 
