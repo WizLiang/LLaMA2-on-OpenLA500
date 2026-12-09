@@ -103,5 +103,5 @@ vivado -source create_project.tcl
 ## 仓库访问统计
 
 <!-- traffic:start -->
-自 2026-11-08 起累计 **51 次浏览 · 277 次克隆**。此前一年多的流量未归档。[统计明细](doc/traffic/)
+自 2026-11-08 起累计 **51 次浏览 · 302 次克隆**。此前一年多的流量未归档。[统计明细](doc/traffic/)
 <!-- traffic:end -->
