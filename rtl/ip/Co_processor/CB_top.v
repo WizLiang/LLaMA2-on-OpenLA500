@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2025 Circuit Breakers
+
 //Defines
 //!!! 当前处理32*64的矩阵向量乘法
 

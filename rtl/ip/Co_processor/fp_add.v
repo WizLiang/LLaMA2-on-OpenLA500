@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // Derived from https://github.com/danshanley/FPU (GPL-3.0).
 // Modified by Circuit Breakers, 2025-07-08, for the accelerator adder interface.
 // Floating-Point Adder (IEEE 754)

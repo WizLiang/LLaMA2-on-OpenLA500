@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2025 Circuit Breakers
+
 //****************************************************************************
 // Description:
 // This module serializes a wide parallel data bus into a stream of

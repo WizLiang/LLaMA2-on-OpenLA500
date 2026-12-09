@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 `timescale 1ns / 1ps
 ////////////////////////////////////////////////////////////////
 // FP32 Sequential/Pipelined Multiplier (2-Stage Pipeline)

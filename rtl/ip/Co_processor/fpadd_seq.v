@@ -1,8 +1,9 @@
+// SPDX-License-Identifier: GPL-3.0-only
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////
 // FP32 Adder 
 
-// https://github.com/danshanley/FPU/blob/master/fpu.v
+// Derived from https://github.com/danshanley/FPU/blob/master/fpu.v (GPL-3.0).
 // Modified by Circuit Breakers, 2025-07-09, for clocked addition and reset.
 
 // Format: 1-bit signed, 8-bit exponents, 23-bit fractions

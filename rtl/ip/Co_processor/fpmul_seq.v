@@ -1,8 +1,9 @@
+// SPDX-License-Identifier: GPL-3.0-only
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////
 // BFP16 Multiplier 
 
-// https://github.com/danshanley/FPU/blob/master/fpu.v
+// Derived from https://github.com/danshanley/FPU/blob/master/fpu.v (GPL-3.0).
 // Modified by Circuit Breakers, 2025-07-09, for sequential multiplication.
 // with slight modifications to turn FP32 to BFP16
 // for area approximation

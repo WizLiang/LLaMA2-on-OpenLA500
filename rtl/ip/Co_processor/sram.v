@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2025 Circuit Breakers
+
 //****************************************************************************
 // Description:
 // A generic synchronous SRAM model with synthesizable initialization support.

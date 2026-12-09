@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2025 Circuit Breakers
+
 /*******************************************************************************
  * 模块名: fp_mul
  * 描述:   IEEE 754浮点乘法器。

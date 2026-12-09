@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2025 Circuit Breakers
 `timescale 1ns / 1ps
 
 ////////////////////////////////////////////////////////////////
