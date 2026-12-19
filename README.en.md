@@ -103,5 +103,5 @@ Share reproduction results or improvement suggestions in [Issues](https://github
 ## Repository traffic
 
 <!-- traffic:start -->
-Since 2026-11-08: **71 page views · 430 clones**. Traffic from the preceding year and a half was not archived. [Traffic details](doc/traffic/)
+Since 2026-11-08: **76 page views · 441 clones**. Traffic from the preceding year and a half was not archived. [Traffic details](doc/traffic/)
 <!-- traffic:end -->
